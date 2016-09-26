@@ -8,20 +8,24 @@ This is an outline of the steps required to make a server. You'll have to look u
 
 * Install node
 * Install packages
+
     npm install express --save
     npm install socket.io --save
     npm install request --save
 * Make teefax folder
 * git pull Muttlee into that folder.
-* Add 8080 to your router's application list
+* Add 8080 to your router's application list. This allows clients from outside your network to connect.
 * Set the Pi to a static IP
 * Create a Teefax CRON job (same as vbit-pi-stream) to update the teletext pages
 * Install the onair.sh script, make it executable and run it.
 * Install pm2:
+
      sudo npm pm2@latest -g
 * To start the server go to ~/teefax/Muttlee and type
-  pm2 start teletextserver.js
-  You might also need to do
-  pm2 save
+
+    pm2 start teletextserver.js
+You might also need to do
+
+    pm2 save
   to ensure that the system starts up automatically
 
