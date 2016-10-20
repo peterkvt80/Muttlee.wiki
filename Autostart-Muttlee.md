@@ -18,7 +18,10 @@ Edit /etc/init.d/pm2 and change HOME from root to pi
 
     pm2 start teletextserver.js 
 
-Do we need to do pm2 save at this point? Not sure.
+Do we need to do pm2 save at this point? Not sure. Obviously you'll want to stop and start this during development. To stop the server it is simply this:
+
+    pm2 stop teletextserver.js
+
 ## Logs and drive space
 The PM2 logs are in ~/.pm2/logs and console.log is sent here. A production version should only send a few error messages here. A bug can fill the drive with logs very fast. Watch this to ensure that it doesn't clog up your system. To show your disk space type:
 
