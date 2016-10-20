@@ -28,6 +28,6 @@ The second truncates the output to only one line.
 
 Finally the tr converts to lower case to complete the filename in the form p<nnn>.tti
 
-Sadly the system does not cope with the 8 bit form of carriage return. So we convert 0x8d to <esc>M as we write it out.
+Sadly the system does not cope with the 8 bit form of carriage return. So we convert 0x8d to ESC+M as we write it out.
 
     cat "$file" | sed 's/\x8d/\x1bM/' > /var/www/onair/$page.tti
