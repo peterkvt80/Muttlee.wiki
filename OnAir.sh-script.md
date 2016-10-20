@@ -13,7 +13,7 @@ Muttlee relies on the page name to identify which page to load. As Teefax page n
     do
       mkdir -p /var/www/onair
       page="$(grep -i PN, $file | sed 's/[PN],\([1-8][A-F a-f 0-9][A-F a-f 0-9]\)[0-9\r]*/\1/' | sed -n '1p' | tr '[:upper:]' '[:lower:]')"
-    cat "$file" | sed 's/\x8d/\x1bM/' > /var/www/onair/$page.tti
+      cat "$file" | sed 's/\x8d/\x1bM/' > /var/www/onair/$page.tti
 
       echo "$file => $page.tti"
     done
