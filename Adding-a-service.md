@@ -46,8 +46,9 @@ then copy the for loop code and change teletext to digitiser2k and onair to d2k
       mkdir -p /var/www/d2k
       page="$(grep -i PN, $file | sed 's/[PN],\([1-8][A-F a-f 0-9][A-F a-f 0-9]\)[0-9\r]*/\1/' | sed -n '1p' | tr 
     '[:upper:]' '[:lower:]')"
-      # cp "$file" /var/www/d2k/$page.tti
       cat "$file" | sed 's/\x8d/\x1bM/' > /var/www/d2k/$page.tti
       echo "$file => $page.tti"
     done
 
+When you are done try out the script. You should see some pages going from digitiser2k into /var/www/d2k
+    sudo /home/pi/onair.sh
