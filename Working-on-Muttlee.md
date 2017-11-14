@@ -4,6 +4,7 @@ Github is documented very well but I can never remember any of it.
 On a Raspberry Pi this is what I do. This assumes that Muttlee has already been installed using Git.
 
 Before doing anything, update your local repo.
+
     git pull origin master
 
 Then when you create something like digitiser2k.html
