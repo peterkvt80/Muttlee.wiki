@@ -50,7 +50,7 @@ then copy the for loop code and change teletext to digitiser2k and onair to d2k
       echo "$file => $page.tti"
     done
 
-When you are done try out the script. You should see some pages going from digitiser2k into
+When you are done try out the script. You should see your pages going from digitiser2k into
     /var/www/d2k
 
     sudo /home/pi/onair.sh
