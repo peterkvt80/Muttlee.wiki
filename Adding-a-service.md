@@ -18,7 +18,9 @@ Now you can check it out and start adding pages.
 The automatic page updating is done by crontab (sudo crontab -e). In the /home/pi folder there is updatePages.sh which checks out the pages from SVN. onair.sh copies and renames the pages to a Muttlee friendly format.
 
 Checkout the new service. If you have it /home/pi/getteletext is a good reference for how to check stuff out and this is how Teefax is checked out.
+
     svn checkout http://teastop.plus.com/svn/teletext/ ~/teletext
 We will make our own so we do
+
     mkdir ~/digitiser2k
     svn checkout http://teastop.plus.com/svn/digitiser2k/ ~/digitiser2k
