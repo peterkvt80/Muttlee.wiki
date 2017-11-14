@@ -12,3 +12,13 @@ Then when you create something like digitiser2k.html
     git add digitiser2k.html
     git commit -m "New digitiser 2000 service"
     git push origin master
+
+## Testing Muttlee
+Muttlee's code begins with teletextserver.js. pm2 is Node's process manager that starts up the server automatically. It can also be started and stopped manually.
+
+    pm2 stop teletextserver
+    pm2 start teletextserver
+
+Once stopped, you can run teletextserver manually and see the console logs etc.
+
+    node teletextserver.js
