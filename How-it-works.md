@@ -12,7 +12,20 @@ doInitialLoad saves the initial page number and then calls doLoad.
 
 doLoad loads a page and caches it if possible. It contains its own event handlers for reading files.
 
-The data object is used to package
+The data object is used for messages between the server and clients. A data object looks like this:
+`  var data = {`
+    `S: "BBCNEWS/BBC",`
+    `page: 100, // Page mpp`
+    `s: 0, // subpage 0`
+    `x: 0, // This signals that we should load the initial page (usually 100)`
+    `y: 0,`
+    `rowText: ''`
+  `}`
+It is mainly used to signal keystrokes but it can also do rows and request pages. S is the service path. page is a hex page number 100..8FF. s is a subpage probably integer up to 100. x and y are the column, row address. rowText is the text to put at that location.
+
+For single keystrokes there is key message called keyMessage. Originating from the client it sends a single character. keyMessage very simply rebroadcasts the key to all clients. It is the client that compares the service and page and if they match then it accepts the keyMessage. So any other client viewing the same page gets updated.
+
+What doesn't happen right now is that keyMessage should be applied to the server's copy of the page then we will have a powerful publishing platform.
 
 package.json is the manifest used by node.
 app.yaml is also required by node.
