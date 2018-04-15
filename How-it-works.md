@@ -24,7 +24,9 @@ The data object is used for messages between the server and clients. A data obje
 ```
 It is mainly used to signal keystrokes but it can also do rows and request pages. S is the service path. page is a hex page number 100..8FF. s is a subpage probably integer up to 100. x and y are the column, row address. rowText is the text to put at that location.
 
-For single keystrokes there is key message called keyMessage. Originating from the client it sends a single character. keyMessage very simply rebroadcasts the key to all clients. It is the client that compares the service and page and if they match then it accepts the keyMessage. So any other client viewing the same page gets updated.
+The service path needs to change as exposing file paths to the web interface is asking for trouble. In future the service should be a name and any path altering information should be trapped. The service name should also default to the main service so an invalid service will redirect to a valid page.
+
+For single keystrokes there is key message called keyMessage. Originating from the client it sends a single character. keyMessage very simply rebroadcasts the key to all clients. It is the client that compares the service and page and if they match then it accepts the keyMessage. So any other client viewing the same page gets updated. So a service can be blank or a name like D2K.
 
 What doesn't happen right now is that keyMessage should be applied to the server's copy of the page then we will have a powerful publishing platform.
 
