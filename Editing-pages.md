@@ -7,6 +7,7 @@ This is how it will work. Key names are given in bold like **esc** for the escap
 **esc** - Press once to enter edit mode. Press twice to exit. While in edit mode you can use most edit.tf commands such as **esc**r to select alpha red. While editing, the page number will change to yellow and also adds the subpage number.
 
 **page up** - Select the next subpage if there is one.
+
 **page down** - Select the previous subpage if there is one.
 
 If you are on a graphics location then you can use the **QWASZX** keys to twiddle pixels.
