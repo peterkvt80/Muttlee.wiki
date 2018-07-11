@@ -20,7 +20,7 @@ This is an outline of the steps required to make a server. You'll have to look u
 * Install the onair.sh script, make it executable and run it.
 * Install pm2:
 
-     sudo npm pm2@latest -g
+     sudo npm install pm2@latest -g
 * To start the server go to ~/teefax/Muttlee and type
 
     pm2 start teletextserver.js
