@@ -8,16 +8,17 @@ First install some stuff
 `sudo apt-get install -y build-essential`
 
 Now enable the modules
-`sudo a2enmod`
-`sudo a2enmod proxy`
-`sudo a2enmod proxy_http`
-`sudo a2enmod proxy_ajp`
-`sudo a2enmod rewrite`
-`sudo a2enmod deflate`
-`sudo a2enmod headers`
-`sudo a2enmod proxy_balancer`
-`sudo a2enmod proxy_connect`
-`sudo a2enmod proxy_html`
+```bash
+sudo a2enmod`
+sudo a2enmod proxy`
+sudo a2enmod proxy_http`
+sudo a2enmod proxy_ajp`
+sudo a2enmod rewrite`
+sudo a2enmod deflate`
+sudo a2enmod headers`
+sudo a2enmod proxy_balancer`
+sudo a2enmod proxy_connect`
+sudo a2enmod proxy_html`
 
 Then sudo /etc/apache2/sites-enabled/ and add this code
 
