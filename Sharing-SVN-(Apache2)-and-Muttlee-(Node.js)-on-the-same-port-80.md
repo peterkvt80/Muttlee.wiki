@@ -4,9 +4,9 @@ What it does is that any request from www.xenoxxx.com gets forwarded to Muttlee 
 
 First install some stuff
 
-`sudo apt-get install libxml2-dev -y`
-`sudo apt-get install -y build-essential`
-
+```sudo apt-get install libxml2-dev -y
+sudo apt-get install -y build-essential
+```
 Now enable the modules
 ```bash
 sudo a2enmod
