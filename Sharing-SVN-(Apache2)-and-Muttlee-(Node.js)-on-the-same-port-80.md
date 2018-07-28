@@ -79,7 +79,7 @@ Then sudo /etc/apache2/sites-enabled/ and add this code
 </VirtualHost>
 
 # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
+```
 
 Finally restart apache2
-```
 `sudo systemctl restart apache2`
