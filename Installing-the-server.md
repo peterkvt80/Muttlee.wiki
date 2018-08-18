@@ -28,4 +28,34 @@ You might also need to do
 
     pm2 save
   to ensure that the system starts up automatically
+# More about node
+You can install using apt install but chances are your Pi won't match. The problem is that the Arm processor has changed three times and the wrong version of node just won't work on the wrong arm. If you type node -v and nothing happens then you got it wrong.
+
+First find the arm version (4,5 or 7) 
+`uname -m`
+This might return armv7l in which case you need the Arm7 version. So go to [Node JS downloads](https://nodejs.org/en/download/) and select ARMv7.
+
+At the time of writing the archive was type xz although gz was used in the past.
+
+Unpack these using
+
+`tar xf node-v8.11.4-linux-armv7l.tar.xz`
+
+Then copy it to a suitable place
+
+`cd node-v8.11.4-linux-armv7l`
+
+`sudo cp -R * /usr/local/bin`
+
+Finally you'll need to add it to the path permanently
+
+`sudo nano ~/.bashrc`
+
+and add this line
+
+`PATH=$PATH:/usr/local/bin`
+
+
+
+
 
