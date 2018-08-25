@@ -8,7 +8,8 @@ pm2 is a system that can keep a process running. It needs npm to install the nod
 
 ##Register pm2 so that it starts automatically
 
-    sudo env PATH=$PATH:/usr/local/bin/pm2 startup linux -u pi
+    sudo env PATH=$PATH:/usr/local/bin/
+    pm2 startup linux -u pi
     pm2 save
 ## Make the pm2 user pi instead of root
 Edit /etc/init.d/pm2 and change HOME from root to pi
