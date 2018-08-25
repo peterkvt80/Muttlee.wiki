@@ -7,6 +7,7 @@ It requires a Pi2 or Pi3. While a Pi1 could be used, it is more complicated and 
 This is an outline of the steps required to make a server. You'll have to look up exactly how to do these steps.
 
 * Install node (see below)
+This worked for me https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Raspberry-Pi/
 * Install packages
 ```
     sudo apt install npm
