@@ -19,8 +19,10 @@ This is an outline of the steps required to make a server. You'll have to look u
 mkdir ~/teefax
 ```
 * git pull Muttlee into that folder.
+* cd ~/teefax
+* git clone https://github.com/peterkvt80/muttlee
 * Add 8080 to your router's application list. This allows clients from outside your network to connect.
-* Set the Pi to a static IP
+* Set the Pi to a static IP (sudo nano /etc/dhcpcd.conf)
 * Create a Teefax CRON job (same as vbit-pi-stream) to update the teletext pages
 * Install the onair.sh script, make it executable and run it.
 * Install pm2:
