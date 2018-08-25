@@ -13,12 +13,13 @@ This is an outline of the steps required to make a server. You'll have to look u
     npm install express --save
     npm install socket.io --save
     npm install request --save
+    npm install pm2@latest -g
 ```
 * Make teefax folder
 ```
 mkdir ~/teefax
 ```
-* git pull Muttlee into that folder.
+* Clone Muttlee into that folder.
 * cd ~/teefax
 * git clone https://github.com/peterkvt80/muttlee
 * Add 8080 to your router's application list. This allows clients from outside your network to connect.
