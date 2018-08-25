@@ -6,9 +6,9 @@ It requires a Pi2 or Pi3. While a Pi1 could be used, it is more complicated and 
 
 This is an outline of the steps required to make a server. You'll have to look up exactly how to do these steps.
 
-* Install node
+* Install node (see below)
 * Install packages
-
+    sudo apt install npm
     npm install express --save
     npm install socket.io --save
     npm install request --save
