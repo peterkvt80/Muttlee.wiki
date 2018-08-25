@@ -8,11 +8,16 @@ This is an outline of the steps required to make a server. You'll have to look u
 
 * Install node (see below)
 * Install packages
+```
     sudo apt install npm
     npm install express --save
     npm install socket.io --save
     npm install request --save
+```
 * Make teefax folder
+```
+mkdir ~/teefax
+```
 * git pull Muttlee into that folder.
 * Add 8080 to your router's application list. This allows clients from outside your network to connect.
 * Set the Pi to a static IP
