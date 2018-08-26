@@ -20,7 +20,7 @@ Then we can do this:
 
 https://certbot.eff.org/lets-encrypt/debianstretch-nginx
 
-The idea is to get your email address linked to the website. The certificate is validated by certbot that places a file on your website that can be picked up by the ACM server. Enter your email address, domain name (xenoxxx.com). The webroot is the path to the public web folder. /home/pi/teefax/muttlee/public
+The idea is to get your email address linked to the website. The certificate is validated by certbot that places a file on your website that can be picked up by the ACM server. Enter your email address, domain name (www.xenoxxx.com). The webroot is the path to the public web folder. /home/pi/teefax/muttlee/public
 
 Copy all of the output. It points to your private key and the renewal details.
 
