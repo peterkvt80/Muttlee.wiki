@@ -16,4 +16,12 @@ https://sirarsalih.com/2014/05/31/setting-up-a-node-server-and-securing-it-with-
 But we really want to do this one
 https://www.techcoil.com/blog/installing-certbot-on-raspbian-stretch-lite-for-obtaining-lets-encrypts-browser-trusted-certificates/
 
-Then we can do this/
+Then we can do this:
+
+https://certbot.eff.org/lets-encrypt/debianstretch-nginx
+
+The idea is to get your email address linked to the website. The certificate is validated by certbot that places a file on your website that can be picked up by the ACM server. Enter your email address, domain name (xenoxxx.com). The webroot is the path to the public web folder. /home/pi/teefax/muttlee/public
+
+Copy all of the output. It points to your private key and the renewal details.
+
+
