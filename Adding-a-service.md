@@ -6,7 +6,7 @@ A service is a collection of pages. The broad steps in making a new service is l
 1. 1 Add a special script to auto copy the pages to a Muttlee compatible format.
 
 ## Adding service to Subversion
-You first need to create a new Subversion repository to hold these. It is possible to use an existing server and add a service that way. It goes something like this
+Create a new Subversion repository to hold the new service. It is possible to use an existing server and add a service that way. It goes something like this
 
     sudo svnadmin create /home/pi/repos/digitiser2k
 
