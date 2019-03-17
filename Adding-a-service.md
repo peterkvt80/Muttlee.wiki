@@ -14,7 +14,9 @@ Also need to change ownership so that apache can mess with it
 
     sudo chown -R www-data:www-data /home/pi/repos
 Now you can check it out and start adding pages.
+[note to self: Subversionwget localhost repos are on 192.168.1.13 along with news generating scripts]
 ## Syncing pages to Muttlee
+[note to self: Muttlee is on 192.168.1.22 but there is a sneaky redirect from 192.168.1.13]
 The automatic page updating is done by crontab (sudo crontab -e). In the /home/pi folder there is
     updatePages.sh
 which checks out the pages from SVN.
