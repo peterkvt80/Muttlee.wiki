@@ -1,3 +1,19 @@
+# Outline
+Each Muttlee client establishes a connection to the server. Messages are sent between client and server in a Data packet. The Data packet contains service and page information as well as column and row so that it can identify a character location on a specific page. 
+
+When a client connects, it is assigned a client ID. A client can request an initial page but by default it will be set to page 100. The page is then parsed from MRG format tti files and split into Data packets for description, timer, rows and fastext.
+
+The server then listens for keystroke events. As a keystroke comes in it is logged and also retransmitted to all connected clients. In this way, all clients watching the same page get updated in real time. Every minute the keyevents are written back to their relevant tti page file and the keyevents log cleared. Also, when a key is typed, the client will show it on an orange background. When the key has been processed and come back from the server, the background is returned to normal to indicate that the server has captured the edit.
+
+If another client opens the page then it is sent as normal but the whole keyevents log is played out to bring the client up to date.
+
+Messages to the client are handled in sketch.js and are registered in socket.on handlers:
+
+keystroke, blank, row, fastext, setpage, description, subpage, timer, id. 
+
+Message to the server are 
+
+keystroke, load, initialLoad, create, clearPage, disconnect
 # Server
 The server part of Muttlee is Javascript running in Node. The main code is teletextserver.js with supporting javascript for pages and services.
 
