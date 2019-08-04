@@ -72,7 +72,8 @@ The pages are in /var/www and the web server root folder is /home/pi/teefax/mutt
 The logical link is 
 `ln -s /var/www /home/pi/teefax/muttlee/public/`
 
-Example: To download page 100 from the wtf service
+When the link is correctly set then for example you could download page 100 from the wtf service using this command
+
 `http://www.xenoxxx.com/www/wtf/p100.tti`
 
 
