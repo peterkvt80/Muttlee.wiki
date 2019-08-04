@@ -64,6 +64,18 @@ and add this line
 
 `PATH=$PATH:/usr/local/bin`
 
+# Enable page download
+Pages can be downloaded by clicking Grab and Download tti. However, this is not enabled until you add a soft symbolic link
+
+The pages are in /var/www and the web server root folder is /home/pi/teefax/muttlee/public
+
+The logical link is 
+`ln -s /var/www /home/pi/teefax/muttlee/public/`
+
+Example: To download page 100 from the wtf service
+`http://www.xenoxxx.com/www/wtf/p100.tti`
+
+
 
 
 
