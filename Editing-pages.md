@@ -1,7 +1,7 @@
 # Editing Pages
-Editing pages is being implemented.
+Editing pages is possible. The main Teefax service is locked but others like WTF are not.
 
-This is how it will work. Key names are given in bold like **esc** for the escape key.
+This is how it works. Key names are given in bold like **esc** for the escape key.
 
 ## Special keys
 **esc** - Press once to enter edit mode. Press twice to exit. While in edit mode you can use most edit.tf commands such as **esc**r to select alpha red. The colour of the top left page number indicates the state. White is the normal viewing state. Yellow is edit mode where you can edit the page. When green it is expecting an edit.tf escape code.
