@@ -22,3 +22,15 @@ Muttlee's code begins with teletextserver.js. pm2 is Node's process manager that
 Once stopped, you can run teletextserver manually and see the console logs etc.
 
     node teletextserver.js
+## Updating npm
+Go to the Muttlee folder and type
+
+    npm outdated
+
+If packages are outdated you can type
+
+    npm update 
+
+This might also uncover renamed packages. These are bad because they will not be updated because the old version is left so it won't break old packages. It might also discover version problems and suggest that you do
+
+    sudo npm i npm@latest -g
