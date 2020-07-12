@@ -12,6 +12,9 @@ This is how it works. Key names are given in bold like **esc** for the escape ke
 
 **QWASZX** If the cursor is in a graphics location then you can use these keys to twiddle mosaic pixels.
 
+## Enabling page editing
+Page editing is enabled at the server end. This means the person running the web server has to do it. My own machine has the code at /home/pi/teefax/muttlee/public/sketch.js. Look for "wtf" and add your own service name in there.
+
 
 
 ## Warning
