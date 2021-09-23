@@ -15,6 +15,7 @@ This worked for me https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Ra
     npm install socket.io --save
     npm install request --save
     npm install pm2@latest -g
+    npm install nunjucks
 ```
 * Make teefax folder
 ```
