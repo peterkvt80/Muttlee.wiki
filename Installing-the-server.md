@@ -16,6 +16,7 @@ This worked for me https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Ra
     npm install request --save
     npm install pm2@latest -g
     npm install nunjucks
+    npm install colorette
 ```
 * Make teefax folder
 ```
