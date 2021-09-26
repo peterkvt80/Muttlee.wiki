@@ -29,6 +29,10 @@ mkdir ~/teefax
 * Set the Pi to a static IP (sudo nano /etc/dhcpcd.conf)
 * Create a Teefax CRON job (same as vbit-pi-stream) to update the teletext pages
 * Install the onair.sh script, make it executable and run it.
+* The private folder needs to be accessible to the server. If it is wrong then the remote control won't appear. You can change the config file to point it to the right place. Or you can add a symbolic link from where the config thinks it should be to the actual folder. Here is my symbolic link: 
+
+    ln -s /home/pi/teefax/muttlee/private /var/www/private
+
 * Install pm2:
 
      sudo npm install pm2@latest -g
