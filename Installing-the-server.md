@@ -8,16 +8,13 @@ This is an outline of the steps required to make a server. You'll have to look u
 
 * Install node (see below)
 This worked for me https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Raspberry-Pi/
+
 * Install packages
 ```
     sudo apt install npm
-    npm install express --save
-    npm install socket.io --save
-    npm install request --save
-    npm install pm2@latest -g
-    npm install nunjucks
-    npm install colorette
+    npm install
 ```
+
 * Make teefax folder
 ```
 mkdir ~/teefax
