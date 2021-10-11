@@ -28,7 +28,7 @@ mkdir ~/teefax
 * Install the onair.sh script, make it executable and run it.
 * The private folder needs to be accessible to the server. If it is wrong then the remote control won't appear. You can change the config file to point it to the right place. Or you can add a symbolic link from where the config thinks it should be to the actual folder. Here is my symbolic link: 
 
-    ln -s /home/pi/teefax/muttlee/private /var/www/private
+    ln -s /var/www/onair /var/www/private/onair
 
 * Install pm2:
 
