@@ -6,34 +6,38 @@ It requires a Pi2 or Pi3. While a Pi1 could be used, it is more complicated and 
 
 This is an outline of the steps required to make a server. You'll have to look up exactly how to do these steps.
 
+* Set the system hostname. I called mine Muttlee. Then log into your internet router and give Muttlee a static IP address. It is recommended to use DHCP and let the router manage static IPs.
+
 * Install node (see below)
 This worked for me https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Raspberry-Pi/
 
 * Install packages
 ```
     sudo apt install npm
-    npm install
 ```
 
-* Make teefax folder
 ```
-mkdir ~/teefax
+cd ~
 ```
-* Clone Muttlee into that folder.
-* cd ~/teefax
+* Clone Muttlee into your home folder.
+* cd ~
 * git clone https://github.com/peterkvt80/muttlee
 * Add 8080 to your router's application list. This allows clients from outside your network to connect.
-* Set the Pi to a static IP (sudo nano /etc/dhcpcd.conf)
 * Create a Teefax CRON job (same as vbit-pi-stream) to update the teletext pages
 * Install the onair.sh script, make it executable and run it.
 * The private folder needs to be accessible to the server. If it is wrong then the remote control won't appear. You can change the config file to point it to the right place. Or you can add a symbolic link from where the config thinks it should be to the actual folder. Here is my symbolic link: 
 
     ln -s /var/www/onair /var/www/private/onair
 
+* Regenerate package-lock.json. Delete it if it exists.
+```
+rm package-lock.json
+npm install
+```
 * Install pm2:
 
      sudo npm install pm2@latest -g
-* To start the server go to ~/teefax/Muttlee and type
+* To start the server go to ~/muttlee and type
 
     pm2 start teletextserver.js
 You might also need to do
