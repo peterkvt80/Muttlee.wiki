@@ -23,8 +23,25 @@ cd ~
 * cd ~
 * git clone https://github.com/peterkvt80/muttlee
 * Add 8080 to your router's application list. This allows clients from outside your network to connect.
-* Create a Teefax CRON job (same as vbit-pi-stream) to update the teletext pages
-* Install the onair.sh script, make it executable and run it.
+* Create the working directories
+```
+sudo mkdir /var/www
+sudo mkdir /var/www/private
+sudo mkdir /var/www/private/onair
+sudo mkdir /var/www/teletext-services
+# copy private web resources
+```
+cd ~/muttlee/private
+sudo cp *.* /var/www/private
+
+# and in the private folder create folders for all the services you will run and make them writable
+cd /var/www/private/onair
+# and repeat this for all the services you are going to support
+sudo mkdir artfax
+sudo chmod 777 artfax
+```
+* Add website key and certificate. (see config.js for details)
+* (more stuff)
 * The private folder needs to be accessible to the server. If it is wrong then the remote control won't appear. You can change the config file to point it to the right place. Or you can add a symbolic link from where the config thinks it should be to the actual folder. Here is my symbolic link: 
 
     ln -s /var/www/onair /var/www/private/onair
@@ -33,6 +50,11 @@ cd ~
 ```
 npm init
 npm install
+```
+* To see if it runs, you can start the system manually. You can see the console output and check for any errors or crashes.
+```
+cd ~/muttlee
+node teletextserver
 ```
 * Install pm2:
 
