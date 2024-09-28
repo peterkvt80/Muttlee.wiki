@@ -29,9 +29,9 @@ cd ~
 
     ln -s /var/www/onair /var/www/private/onair
 
-* Regenerate package-lock.json. Delete it if it exists.
+* Update the packages
 ```
-rm package-lock.json
+npm init
 npm install
 ```
 * Install pm2:
