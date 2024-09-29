@@ -15,3 +15,10 @@ Install the latest version of npm.
 `sudo n latest`
 
 At the time of writing, the version installed is v16.10.0
+# Updating packages
+Github will start to complain as packages get outdated.
+```
+npm update
+# and if things need fixing then this will apply any known fixes.
+npm audit fix --force
+```
