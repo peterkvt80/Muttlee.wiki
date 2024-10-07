@@ -23,6 +23,7 @@ npm update
 npm audit fix --force
 ```
 # Updating client libraries
+If the socket.io client and server versions don't match then the client won't be able to establish a connection to the server.
 The client uses the p5js libraries. Go to the p5js page to download the current p5.dom.min.js and p5.min.js. The socket.io library can be installed by fetching it and then copying the library to the correct place.
 ```
 cd ~/muttlee
