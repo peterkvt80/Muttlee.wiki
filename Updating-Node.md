@@ -22,3 +22,10 @@ npm update
 # and if things need fixing then this will apply any known fixes.
 npm audit fix --force
 ```
+# Updating client libraries
+The client uses the p5js libraries. Go to the p5js page to download the current p5.dom.min.js and p5.min.js. The socket.io library can be installed by fetching it and then copying the library to the correct place.
+```
+cd ~/muttlee
+npm install socket.io-client
+cp node_modules/socket.io-client/dist/socket.io.min.js public/libraries/
+```
