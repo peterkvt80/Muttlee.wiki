@@ -34,3 +34,15 @@ If packages are outdated you can type
 This might also uncover renamed packages. These are bad because they will not be updated because the old version is left so it won't break old packages. It might also discover version problems and suggest that you do
 
     sudo npm i npm@latest -g
+# Lint
+I use standardJS to lint the code as it works with Node. Using the --fix option writes back the file with the simple fixes done. It will remove semicolons that don't need to be there and pretty print among other things. You should also look at the output for errors that it can not fix.
+
+To install it 
+```
+sudo node install standard --global
+```
+And then to run it use commands like this:
+```
+standard teletextserver.js --fix
+standard public/*.js --fix
+```
