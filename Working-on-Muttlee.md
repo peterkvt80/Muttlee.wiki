@@ -37,7 +37,7 @@ This might also uncover renamed packages. These are bad because they will not be
 # Lint
 I use standardJS to lint the code as it works with Node. Using the --fix option writes back the file with the simple fixes done. It will remove semicolons that don't need to be there and pretty print among other things. You should also look at the output for errors that it can not fix.
 
-To install it 
+## Install and run
 ```
 sudo node install standard --global
 ```
@@ -45,4 +45,9 @@ And then to run it use commands like this:
 ```
 standard teletextserver.js --fix
 standard public/*.js --fix
+```
+## Manual fixups
+Because p5 drops in a lot of globals that aren't declared locally, standardJS thinks that they are undefined. The cure is to add a line declaring these globals to standardJS.
+```
+/* globals constrain, */
 ```
