@@ -1,4 +1,31 @@
 # Adding a service
+
+TODO! Rewrite all of this! Services are now declared in config.js and constants.js. The pages are updated using update-service-pages.js. All other setup and management is done automatically.
+
+# Making an editable Muttlee service
+Muttlee uses git repositories for editable services. You need to use an ssh based repo in order to write changes. In the case of github this means that you need to supply your public key to the github repo and have the matching private key on your Muttlee server. As the automatic merge process might cause conflicts and we don't want to end up with multiple branches we need to issue a command to make sure that everything merges without causing errors.
+```
+git config pull.rebase false
+```
+
+## Example: Artfax editable service
+The repo URL is
+```
+git@github.com:peterkvt80/service-artfax.git
+```
+and this gets cloned into Muttlee at
+```
+/var/www/teletext-services/onair/artfax
+```
+The pages are processed and copied over to their on-air location together with a manifest at 
+```
+/var/www/private/onair/artfax
+```
+If Muttlee users change pages, then the updated pages are copied back from on-air to our repo clone and merged and pushed back to the repo.
+--//--
+
+OLD NOTES:
+
 A service is a collection of pages. The broad steps in making a new service is like this. These instructions assume that you have already got a working Muttlee installation complete with automatic updating.
 
 1. 1 Create a new project folder and add it to Subversion. One Subversion can run multiple services.
