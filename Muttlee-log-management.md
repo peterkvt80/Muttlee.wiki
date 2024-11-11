@@ -17,9 +17,9 @@ sudo apt install logrotate
 ```
 
 Check that `/etc/logrotate.conf` includes the line `/etc/logrotate.d`.
-In the `logrotate.d` folder create a file called `teletextserver.conf` containing this text. In this case my home directory is `/home/pi`.
+In the `logrotate.d` folder create a file called `teletextserver.conf` containing this text. In this case my home directory is `/home/peter`.
 ```
-/home/pi/.pm2/logs/* {
+/home/peter/.pm2/logs/* {
     weekly
     rotate 3
     size 10M
