@@ -1,15 +1,22 @@
-#Installing the Server
+#Installing the Muttlee Server
 
-The server works using node.js. It works equally well on Windows or Mac. Just download the package and install it. It can also be installed on Linux. This is how to set node up on a Raspberry Pi.
+The server works using node.js. It works equally well on Windows or Mac. Just download the package and install it. It can also be installed on Linux. This is how to set Node up on a Raspberry Pi.
 
-It requires a Pi2 or Pi3. While a Pi1 could be used, it is more complicated and these instructions will not work.
+It requires a Pi2 or better. A Pi1 can also but these instructions will not work.
 
 This is an outline of the steps required to make a server. You'll have to look up exactly how to do these steps.
 
-* Set the system hostname. I called mine Muttlee. Then log into your internet router and give Muttlee a static IP address. It is recommended to use DHCP and let the router manage static IPs.
+* Set the system hostname in Preferences->Raspberry Pi. I called mine Muttlee. You can also enable SSH if you like. Then log into your internet router and give Muttlee a static IP address. It is recommended to use DHCP and let the router manage static IPs. 
 
 * Install node (see below)
 This worked for me https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Raspberry-Pi/
+
+or
+```
+$ sudo apt update
+$ sudo apt upgrade
+$ sudo apt-get install nodejs -y
+```
 
 * Install packages
 ```
