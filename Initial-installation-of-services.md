@@ -11,13 +11,17 @@ The usual location for these folders are
 # and
 /var/www/private/onair/...
 ```
+You will also need to install subversion if you are connecting to the teefax server.
+```
+$ sudo apt install subversion
+```
 ## Example of installing one service
 My technique is to run the updater and find and fix the errors until everything is working.
 
 Go to the muttlee folder and run an update, noting any errors.
 ```
 cd ~/muttlee
-node update-teletext-pages.js
+node update-service-pages.js
 ```
 In this case it says
 ```
