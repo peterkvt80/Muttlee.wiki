@@ -9,13 +9,13 @@ git config pull.rebase false
 ```
 
 ## Example: Artfax editable service
-The repo URL is
+The repo URL is loaded into the artfax folder using
 ```
-git@github.com:peterkvt80/service-artfax.git
+git@github.com:peterkvt80/service-artfax.git artfax
 ```
 and this gets cloned into Muttlee at
 ```
-/var/www/teletext-services/onair/artfax
+/var/www/teletext-services/artfax
 ```
 The pages are processed and copied over to their on-air location together with a manifest at 
 ```
