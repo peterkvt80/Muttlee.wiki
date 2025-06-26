@@ -39,7 +39,7 @@ I use standardJS to lint the code as it works with Node. Using the --fix option 
 
 ## Install and run
 ```
-sudo node install standard --global
+sudo npm install standard --global
 ```
 And then to run it use commands like this:
 ```
