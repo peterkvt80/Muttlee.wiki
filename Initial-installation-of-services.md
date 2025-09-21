@@ -31,3 +31,15 @@ So I make the folder
 ```
 sudo mkdir /var/www/teletext-services/spark-teletext
 ```
+
+# Adding a server on github
+
+Github requires an ssh rsa key. Install your private key on the Muttlee server. Go to the teletext page repo and add the public key to it. Check that the authentication works. If it does, then cd to Muttlee's cloned repo and set the remote url of the service.
+
+```
+ssh -T git@github.com
+cd /var/www/teletext-services/wtf/
+git remote set-url origin git@github.com:peterkvt80/service-wiki.git
+
+```
+Check that the repo can push and pull. You may need to tidy up conflicts first.
