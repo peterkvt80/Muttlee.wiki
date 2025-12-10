@@ -80,6 +80,12 @@ Then sudo /etc/apache2/sites-enabled/ and add this code
 
 # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
 ```
-
+To merge servers you can add multiple proxies like this:
+```
+    ProxyPass /main http://192.168.1.22:3000/
+    ProxyPassReverse /main http://192.168.1.22:3000/
+    ProxyPass / http://192.168.1.22:8080/
+    ProxyPassReverse / http://192.168.1.22:8080/
+```
 Finally restart apache2
 `sudo systemctl restart apache2`
